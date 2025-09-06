@@ -1,0 +1,26 @@
+Partners: Gautam Jayakishan
+          Anshuman Deodhar
+
+Functions implemented by each partner:
+1) Anshuman:
+-void initialize_deck
+-int shuffle
+-int deal_player_cards
+-struct card* next_card
+-size_t deck_size
+-int add_card
+-int remove_card
+-char check_add_book
+-void print_hand
+
+2) Gautam:
+-int search
+-int transefer_cards
+-int count_books
+-int game_over
+-int reset_player
+-char computer_play
+-char user_play
+-void print_books
+
+***Both partners worked together on implementin game_play() and the subsequent main method.
