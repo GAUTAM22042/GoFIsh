@@ -81,7 +81,7 @@ A command-line implementation of the classic card game **Go Fish**, written in *
 
 ## 👤 Author
 
-**Gautam Jayakishan**
+**Gautam Jayakishan and Anshuman Deodhar **
 
 * [LinkedIn](https://www.linkedin.com/in/gautam-jayakishan-350a8b1b8/)
 * Email: [jgautam2204@gmail.com](mailto:jgautam2204@gmail.com)
